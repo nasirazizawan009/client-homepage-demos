@@ -13,6 +13,11 @@ Repo/demo base URL after GitHub Pages is enabled:
 | Autotech Indianapolis | (317) 830-6300 | Not found | Not found | `https://nasirazizawan009.github.io/client-homepage-demos/autotech-indianapolis/` |
 | Atech Auto Repair | (415) 337-5425 | Not found | Not found | `https://nasirazizawan009.github.io/client-homepage-demos/atech-auto-repair/` |
 
+## Send Status
+
+- Vern's Auto Repair email sent on 2026-05-24 from `outreach@keyboardtester.click` to `vern@verns.com` and `vernsautomotive@yahoo.com`.
+- A & B Muffler Shop, Rockaway Sentry Hardware, Autotech Indianapolis, and Atech Auto Repair were not emailed because no public recipient email was found during research.
+
 ## Source Notes
 
 - A & B Muffler Shop: AllBiz lists phone, address, Facebook presence, 4.8 rating, 100+ reviews, and no website; Chamber lists 216 reviews.
